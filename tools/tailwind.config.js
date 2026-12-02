@@ -1,5 +1,7 @@
 // Tailwind config: same theme as the inlined stylesheet
 module.exports = {
+  // Тёмная тема включается классом .dark на <html>
+  darkMode: 'class',
   // Path to the temp copy of index.html is passed by build-css.sh
   content: [process.env.TW_CONTENT || './index.html'],
   theme: {

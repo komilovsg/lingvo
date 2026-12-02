@@ -1,5 +1,5 @@
 // Версия кэша: при изменении файлов приложения увеличьте номер — старые кэши удалятся
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `lingvo-${VERSION}`;
 const RUNTIME_CACHE = `lingvo-runtime-${VERSION}`;
 
