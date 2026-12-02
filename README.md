@@ -31,6 +31,7 @@ A language-learning web app for Russian and Tajik speakers. Learn English, Germa
 - **Installable PWA:** add it to the home screen and it works offline after the first visit.
 - **Light and dark theme:** follows the system setting, with a manual toggle.
 - **Saved locally:** progress is stored in the browser's `localStorage`. No account and no server.
+- **Backup:** "Save progress" in the footer downloads a JSON file, "Load progress" restores it on this or another device after a confirmation that shows what the file contains.
 
 ## Tech
 
@@ -86,4 +87,4 @@ The site is hosted on Vercel and connected to this repository. A push to `main` 
 
 - Audio uses the Web Speech API. Voice quality depends on the voices installed on the device. If the browser has no speech synthesis at all, the app shows a message and "pick what you hear" questions are replaced with regular ones.
 - Pronunciation check needs speech recognition and the microphone permission, and an internet connection. Browsers without speech recognition (Firefox) don't show the microphone buttons.
-- On iOS, use Share → "Add to Home Screen" to install.
+- Safari never offers an install prompt, so on iPhone and iPad (any browser) and in Safari on Mac the Install button opens step-by-step instructions (Share → "Add to Home Screen", or File → "Add to Dock" in Safari 17+). Chrome and Edge show their own install prompt.
