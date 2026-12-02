@@ -27,7 +27,7 @@ A language-learning web app for Russian and Tajik speakers. Learn English, Germa
 - **Pronunciation check:** tap the microphone next to a word, say it, and the app tells you if it was recognized. It uses the browser's speech recognition (Chrome and Safari, not Firefox). Chrome sends the audio to Google's speech service. No points, and it does not affect review.
 - **Daily goal and streak:** pick 10, 20 or 30 answers a day (default 20). Every answered test or review question counts, right or wrong, and so does a pronunciation attempt that was recognized. Reaching the goal gives a one-time +20 bonus points per day. Days in a row with the goal reached make a streak, shown with a 7-day strip. Resetting progress clears the streak but keeps the chosen goal.
 - **Dictionary:** all words of the course, searchable, filterable by level, with a memory-strength indicator.
-- **Points:** you earn points for passing a level the first time and for reviewing words that are due. Retaking a test you already passed earns nothing.
+- **Points:** you earn points for passing a level the first time and for reviewing words that are due. Retaking a test you already passed earns nothing. Every 100 points is a new rank: the star in the header shows the points within the current rank and changes colour with each rank (green, blue, purple, orange, red, then gold). Tap the star to see your rank and how many points are left to the next one.
 - **Installable PWA:** add it to the home screen and it works offline after the first visit.
 - **Light and dark theme:** follows the system setting, with a manual toggle.
 - **Saved locally:** progress is stored in the browser's `localStorage`. No account and no server.
